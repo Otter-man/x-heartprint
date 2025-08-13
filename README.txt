@@ -13,6 +13,7 @@ behavior:
 - saves to Downloads/x-heartprint/ with unique filenames
 - stores {id, ts, url, filename} in chrome.storage.local
 - options page lets you export likes.json and clear the db
+- tweet IDs are stored also in screenshots' file names
 
 notes:
 - only captures when the x.com tab is active + window is focused (chrome limitation)
